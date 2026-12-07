@@ -24,6 +24,10 @@
   pdf: 'https://ZiqiGuo98.github.io/files/2025AIReview.pdf'
   selected: true
 
+- citation: 'Carne, Daniel, **Ziqi Guo**, and Xiulin Ruan. "Overcoming the curse of dimensionality: Enabling multi-layer photon transport with recurrent neural network." arXiv preprint arXiv:2509.22890 (2025).'
+  link: 'https://arxiv.org/abs/2509.22890'
+  pdf: 'https://ZiqiGuo98.github.io/files/2025RNN.pdf'
+
 - citation: '**Ziqi Guo**, Ioanna Katsamba, Daniel Carne, Dudong Feng, Kellan Moss, Emily Barber, Ziqi Fang, Andrea Felicelli, and Xiulin Ruan. "Electronic and phononic characteristics of high-performance radiative cooling pigments h-BN: A comparative study to BaSO4." Materials Today Physics (2025): 101721.'
   link: 'https://www.sciencedirect.com/science/article/abs/pii/S254252932500077X'
   pdf: 'https://ZiqiGuo98.github.io/files/2025hBN-paint-sim.pdf'
@@ -41,6 +45,10 @@
   link: 'https://pubs.aip.org/aip/apl/article/125/23/231106/3323601/First-principles-prediction-of-zone-center-optical'
   pdf: 'https://ZiqiGuo98.github.io/files/2024hBN-optics.pdf'
   selected: true
+
+- citation: 'Gavin Ruan, **Ziqi Guo**, and Guang Lin. "Where to Build Food Banks and Pantries: A Two-Level Machine Learning Approach." arXiv preprint arXiv:2410.15420 (2024).'
+  link: 'https://arxiv.org/abs/2410.15420'
+  pdf: 'https://ZiqiGuo98.github.io/files/2024FoodBank.pdf'
 
 - citation: 'Daniel Carne, Joseph Peoples, **Ziqi Guo**, Dudong Feng, Zherui Han, Xiaojie Liu, and Xiulin Ruan. FOS: A fully integrated open-source program for Fast Optical Spectrum calculations of nanoparticle media. *Computer Physics Communications, Oct. 2024*.'
   link: 'https://www.sciencedirect.com/science/article/abs/pii/S0010465524003163'
